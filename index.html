@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON NOIR -- SS25 Campaign</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+
+  <!-- ===================== LOADER ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__wordmark">
+        <div class="loader__line-wrap"><span class="loader__line">MAISON</span></div>
+        <div class="loader__line-wrap"><span class="loader__line loader__line--serif">NOIR</span></div>
+      </div>
+      <div class="loader__rule"></div>
+      <span class="loader__sub">Spring / Summer / 2025</span>
+    </div>
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+  </div>
+
+  <!-- ===================== PAGE WIPE (TRANSITIONS) ===================== -->
+  <div class="pagewipe" id="pagewipe" aria-hidden="true"></div>
+
+  <!-- ===================== CURSOR ===================== -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <div class="cursor__label" id="cursorLabel"></div>
+  </div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__brand">MAISON NOIR</a>
+    <div class="nav__center">
+      <span class="nav__season">SS25</span>
+    </div>
+    <div class="nav__right">
+      <a href="lookbook.html" class="nav__link">Lookbook</a>
+      <a href="collection.html" class="nav__link">Collection</a>
+      <a href="story.html" class="nav__link">Story</a>
+      <a href="credits.html" class="nav__cta">Credits</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1920&q=90">
+        <source src="https://cdn.coverr.co/videos/coverr-fashion-model-walking-9175/1080p.mp4" type="video/mp4" />
+      </video>
+      <img
+        class="hero__img"
+        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1920&q=90"
+        alt="SS25 Campaign - Editorial hero"
+        loading="eager"
+      />
+      <div class="hero__vignette"></div>
+    </div>
+
+    <div class="hero__meta">
+      <span class="hero__meta-item">Spring</span>
+      <span class="hero__meta-sep">--</span>
+      <span class="hero__meta-item">Summer 2025</span>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" aria-label="The Quiet Luxury">
+        <span class="hero__line"><em class="hero__word">The</em></span>
+        <span class="hero__line"><span class="hero__word">Quiet</span></span>
+        <span class="hero__line"><span class="hero__word">Luxury</span></span>
+      </h1>
+      <p class="hero__tagline">A collection defined by restraint</p>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-text">Scroll</span>
+      <div class="hero__scroll-bar"><div class="hero__scroll-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== CAMPAIGN STORY ===================== -->
+  <section class="campaign" id="campaign">
+    <div class="campaign__layout">
+      <div class="campaign__text">
+        <span class="eyebrow">Collection SS25</span>
+        <h2 class="campaign__heading">
+          Dressed<br /><em>in Silence</em>
+        </h2>
+        <p class="campaign__body">
+          A study in reduction. Where absence becomes presence and the space
+          between garments speaks louder than the clothes themselves. This
+          season, MAISON NOIR strips away everything that isn't essential --
+          leaving only what endures.
+        </p>
+        <p class="campaign__body">
+          Fluid silhouettes informed by tailoring tradition. Materials sourced
+          from heritage mills in Italy and Japan. Every seam placed with
+          absolute intention.
+        </p>
+        <a href="story.html" class="text-link" aria-label="Read the campaign story">
+          <span>Read the campaign story</span>
+          <svg width="20" height="10" viewBox="0 0 20 10" fill="none" aria-hidden="true">
+            <path d="M0 5H18M13 1L18 5L13 9" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+        </a>
+      </div>
+      <div class="campaign__visual">
+        <div class="campaign__img-wrap reveal" data-reveal="image" data-parallax="10">
+          <img
+            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=90"
+            alt="Campaign editorial - Paris 2025"
+            loading="lazy"
+          />
+        </div>
+        <span class="campaign__caption">Campaign - Paris, February 2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-hidden="true" hidden>
+    <div class="ticker__track">
+      <div class="ticker__inner">
+        <span class="ticker__item">SS25 Collection</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Maison Noir</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Quiet Luxury</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Paris · Tokyo · New York</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Handcrafted Excellence</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">SS25 Collection</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Maison Noir</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Quiet Luxury</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Paris · Tokyo · New York</span>
+        <span class="ticker__dot">·</span>
+        <span class="ticker__item">Handcrafted Excellence</span>
+        <span class="ticker__dot">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CHAPTERS (NAV TEASERS) ===================== -->
+  <section class="chapters" id="chapters" aria-label="Campaign chapters">
+    <header class="chapters__head">
+      <div>
+        <span class="eyebrow">Campaign Chapters</span>
+        <h2 class="chapters__title">Five pages.<br /><em>One atmosphere.</em></h2>
+      </div>
+      <p class="chapters__desc">
+        A campaign site with real pacing: imagery first, text that lingers, and motion that feels editorial.
+      </p>
+    </header>
+
+    <div class="chapters__grid">
+      <a class="chapter-card reveal" data-reveal="card" data-cursor="Open" href="lookbook.html">
+        <div class="chapter-card__media" data-parallax="8">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1400&q=90" alt="Lookbook chapter cover" loading="lazy" />
+        </div>
+        <div class="chapter-card__meta">
+          <span class="chapter-card__num">01</span>
+          <span class="chapter-card__label">Lookbook</span>
+        </div>
+        <h3 class="chapter-card__title">Silhouette Study</h3>
+      </a>
+
+      <a class="chapter-card reveal" data-reveal="card" data-cursor="Open" href="collection.html">
+        <div class="chapter-card__media" data-parallax="10">
+          <img src="https://images.unsplash.com/photo-1520975869018-9e5a6f3f1b93?auto=format&fit=crop&w=1400&q=90" alt="Collection chapter cover" loading="lazy" />
+        </div>
+        <div class="chapter-card__meta">
+          <span class="chapter-card__num">02</span>
+          <span class="chapter-card__label">Collection</span>
+        </div>
+        <h3 class="chapter-card__title">Pieces, not products</h3>
+      </a>
+
+      <a class="chapter-card reveal" data-reveal="card" data-cursor="Open" href="story.html">
+        <div class="chapter-card__media" data-parallax="12">
+          <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1400&q=90" alt="Story chapter cover" loading="lazy" />
+        </div>
+        <div class="chapter-card__meta">
+          <span class="chapter-card__num">03</span>
+          <span class="chapter-card__label">Story</span>
+        </div>
+        <h3 class="chapter-card__title">A quiet narrative</h3>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== LOOKBOOK GRID ===================== -->
+  <section class="lookbook" id="lookbook" hidden>
+    <header class="lookbook__header">
+      <div class="lookbook__header-left">
+        <span class="eyebrow">The Looks</span>
+        <h2 class="lookbook__title">SS25<br />Lookbook</h2>
+      </div>
+      <p class="lookbook__desc">
+        Six definitive looks from the<br />Spring Summer collection.
+      </p>
+    </header>
+
+    <div class="lookbook__grid">
+      <article class="look look--01" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1400&q=90"
+            alt="Look 01 — The Minimalist"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">01</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">01</span>
+          <h3 class="look__name">The Minimalist</h3>
+        </div>
+      </article>
+
+      <article class="look look--02" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=900&q=90"
+            alt="Look 02 — The Architect"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">02</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">02</span>
+          <h3 class="look__name">The Architect</h3>
+        </div>
+      </article>
+
+      <article class="look look--03" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=90"
+            alt="Look 03 — The Poet"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">03</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">03</span>
+          <h3 class="look__name">The Poet</h3>
+        </div>
+      </article>
+
+      <article class="look look--04" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1400&q=90"
+            alt="Look 04 — The Avant-Garde"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">04</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">04</span>
+          <h3 class="look__name">The Avant-Garde</h3>
+        </div>
+      </article>
+
+      <article class="look look--05" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=90"
+            alt="Look 05 — The Icon"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">05</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">05</span>
+          <h3 class="look__name">The Icon</h3>
+        </div>
+      </article>
+
+      <article class="look look--06" data-cursor="View Look">
+        <div class="look__img-wrap">
+          <img
+            class="look__img"
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=90"
+            alt="Look 06 — The Classic"
+            loading="lazy"
+          />
+          <div class="look__overlay">
+            <span class="look__overlay-num">06</span>
+            <span class="look__overlay-cta">View Look ↗</span>
+          </div>
+        </div>
+        <div class="look__info">
+          <span class="look__num">06</span>
+          <h3 class="look__name">The Classic</h3>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== STYLING NOTES (PINNED) ===================== -->
+  <section class="details" id="details" hidden>
+    <div class="details__left">
+      <div class="details__sticky">
+        <div class="details__images">
+          <div class="details__img-wrap" data-index="0">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=90"
+              alt="Styling — Look 01"
+              loading="lazy"
+            />
+          </div>
+          <div class="details__img-wrap" data-index="1">
+            <img
+              src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1200&q=90"
+              alt="Styling — Look 02"
+              loading="lazy"
+            />
+          </div>
+          <div class="details__img-wrap" data-index="2">
+            <img
+              src="https://images.unsplash.com/photo-1594938298603-c8148c4b4459?auto=format&fit=crop&w=1200&q=90"
+              alt="Styling — Look 03"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="details__counter">
+          <span class="details__counter-current">01</span>
+          <span class="details__counter-sep">/</span>
+          <span class="details__counter-total">03</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="details__right">
+      <div class="details__panel" data-panel="0">
+        <span class="eyebrow">Look 01 — Styling Notes</span>
+        <h3 class="details__heading">The<br /><em>Overcoat</em></h3>
+        <p class="details__desc">
+          An oversized silhouette in heritage-weight double-faced cashmere.
+          Cut wide through the shoulder, tapered at the hem. Worn as statement,
+          as armour, as art. The coat becomes the outfit.
+        </p>
+        <ul class="details__items">
+          <li>Oversized cashmere overcoat, Ivory</li>
+          <li>High-rise tailored trousers, Stone</li>
+          <li>Square-toe leather mules, Ecru</li>
+          <li>Long silk scarf, Ivory / Black</li>
+        </ul>
+        <span class="details__avail">Available April 2025</span>
+      </div>
+
+      <div class="details__panel" data-panel="1">
+        <span class="eyebrow">Look 02 — Styling Notes</span>
+        <h3 class="details__heading">The<br /><em>Silhouette</em></h3>
+        <p class="details__desc">
+          Structured precision meets fluid movement. A double-breasted blazer
+          recut in silk-wool blend, paired with wide-leg trousers that fall
+          with architectural grace. Power dressing reimagined without
+          aggression.
+        </p>
+        <ul class="details__items">
+          <li>Double-breasted silk-wool blazer, Charcoal</li>
+          <li>Wide-leg trousers, Midnight Black</li>
+          <li>Crew-neck silk shell, Cream</li>
+          <li>Block-heel slingback, Black patent</li>
+        </ul>
+        <span class="details__avail">Available April 2025</span>
+      </div>
+
+      <div class="details__panel" data-panel="2">
+        <span class="eyebrow">Look 03 — Styling Notes</span>
+        <h3 class="details__heading">The<br /><em>Drape</em></h3>
+        <p class="details__desc">
+          Bias-cut silk that moves like liquid. An evening gown stripped of
+          ceremony — worn in daylight, with flat sandals and undone hair.
+          The poetry lives in the contradiction of silk at noon.
+        </p>
+        <ul class="details__items">
+          <li>Bias-cut silk slip dress, Champagne</li>
+          <li>Sheer organza overlay, Nude</li>
+          <li>Minimal leather sandals, Tan</li>
+          <li>Single gold cuff bracelet</li>
+        </ul>
+        <span class="details__avail">Available May 2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BRAND VALUES / MANIFESTO ===================== -->
+  <section class="manifesto" id="manifesto" hidden>
+    <div class="manifesto__inner">
+      <span class="eyebrow eyebrow--light">Creative Direction</span>
+      <h2 class="manifesto__statement">
+        We believe in the power of less. In clothing that doesn't shout.
+        In beauty that reveals itself slowly — like light through linen.
+      </h2>
+      <div class="manifesto__pillars">
+        <div class="manifesto__pillar">
+          <span class="manifesto__pillar-num">01</span>
+          <h3 class="manifesto__pillar-title">Craft</h3>
+          <p class="manifesto__pillar-text">
+            Every garment produced in limited quantities by artisan workshops
+            in Milan and Kyoto. No compromises in construction.
+          </p>
+        </div>
+        <div class="manifesto__pillar">
+          <span class="manifesto__pillar-num">02</span>
+          <h3 class="manifesto__pillar-title">Restraint</h3>
+          <p class="manifesto__pillar-text">
+            We make fewer things. Better things. Pieces intended to outlast
+            seasons, trends, and the relentless noise of fashion.
+          </p>
+        </div>
+        <div class="manifesto__pillar">
+          <span class="manifesto__pillar-num">03</span>
+          <h3 class="manifesto__pillar-title">Intention</h3>
+          <p class="manifesto__pillar-text">
+            Every choice — fabric, cut, colour — is deliberate.
+            Nothing exists by accident. Nothing is decorative for its own sake.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINALE / CTA ===================== -->
+  <section class="finale" id="finale" hidden>
+    <div class="finale__media">
+      <img
+        class="finale__img"
+        src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1920&q=90"
+        alt="Collection — explore the full range"
+        loading="lazy"
+      />
+      <div class="finale__overlay"></div>
+    </div>
+    <div class="finale__content">
+      <span class="finale__label">Spring Summer 2025</span>
+      <h2 class="finale__title">
+        Begin<br /><em>the Journey</em>
+      </h2>
+      <p class="finale__sub">
+        The full collection is now available<br />online and in select stores worldwide.
+      </p>
+      <div class="finale__actions">
+        <a href="#" class="btn btn--outline-light">Shop the Collection</a>
+        <a href="#" class="text-link text-link--light">Find a Store ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__wordmark">MAISON NOIR</span>
+        <p class="footer__tagline">Quiet Luxury. Permanent Presence.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Campaign</h4>
+          <a href="lookbook.html">Lookbook</a>
+          <a href="collection.html">Collection</a>
+          <a href="story.html">Story</a>
+          <a href="credits.html">Credits</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Agency</h4>
+          <a href="credits.html">Contact</a>
+          <a href="credits.html#creditsList">Credits</a>
+          <a href="story.html#locations">Locations</a>
+          <a href="collection.html#materials">Materials</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Notes</h4>
+          <a href="lookbook.html#looks">Looks</a>
+          <a href="collection.html#grid">Grid</a>
+          <a href="story.html#chapters">Chapters</a>
+          <a href="credits.html#form">Inquiries</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">(c) 2025 MAISON NOIR. All rights reserved.</span>
+      <div class="footer__legal">
+        <a href="credits.html">Privacy</a>
+        <a href="credits.html">Legal</a>
+        <a href="credits.html">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON NOIR -- SS25 Lookbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lookbook">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__wordmark">
+        <div class="loader__line-wrap"><span class="loader__line">MAISON</span></div>
+        <div class="loader__line-wrap"><span class="loader__line loader__line--serif">NOIR</span></div>
+      </div>
+      <div class="loader__rule"></div>
+      <span class="loader__sub">Lookbook / SS25</span>
+    </div>
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+  </div>
+
+  <div class="pagewipe" id="pagewipe" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <div class="cursor__label" id="cursorLabel"></div>
+  </div>
+
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__brand">MAISON NOIR</a>
+    <div class="nav__center">
+      <span class="nav__season">SS25</span>
+    </div>
+    <div class="nav__right">
+      <a href="lookbook.html" class="nav__link nav__link--active">Lookbook</a>
+      <a href="collection.html" class="nav__link">Collection</a>
+      <a href="story.html" class="nav__link">Story</a>
+      <a href="credits.html" class="nav__cta">Credits</a>
+    </div>
+  </nav>
+
+  <header class="page-hero page-hero--lookbook">
+    <div class="page-hero__media">
+      <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1920&q=90" alt="Lookbook hero" loading="eager" />
+      <div class="page-hero__vignette"></div>
+    </div>
+    <div class="page-hero__inner">
+      <span class="eyebrow eyebrow--light">The Looks</span>
+      <h1 class="page-hero__title" data-stagger="lines">SS25<br /><em>Lookbook</em></h1>
+      <p class="page-hero__sub">Vertical portraits, editorial captions, and motion that follows your pace.</p>
+      <div class="page-hero__cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="page-hero__cue-rule"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="magazine" id="looks" aria-label="Lookbook editorial">
+      <div class="magazine__grid">
+        <figure class="magazine__item magazine__item--full reveal" data-reveal="image">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=90" alt="Look 01 - The Minimalist" loading="lazy" />
+          <figcaption class="magazine__caption">
+            <span class="magazine__num">01</span>
+            <span class="magazine__name">The Minimalist</span>
+            <span class="magazine__note">Wool tailoring, worn soft.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="magazine__item reveal" data-reveal="image" data-parallax="10">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=1200&q=90" alt="Look 02 - The Architect" loading="lazy" />
+          <figcaption class="magazine__caption magazine__caption--overlay">
+            <span class="magazine__num">02</span>
+            <span class="magazine__name">The Architect</span>
+            <span class="magazine__note">Linen with structure.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="magazine__item reveal" data-reveal="image" data-parallax="12">
+          <img src="https://images.unsplash.com/photo-1520975869018-9e5a6f3f1b93?auto=format&fit=crop&w=1200&q=90" alt="Look 03 - Evening Light" loading="lazy" />
+          <figcaption class="magazine__caption">
+            <span class="magazine__num">03</span>
+            <span class="magazine__name">Evening Light</span>
+            <span class="magazine__note">A sheer layer that catches dusk.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="magazine__item magazine__item--wide reveal" data-reveal="image">
+          <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=1800&q=90" alt="Look 04 - The Weekend" loading="lazy" />
+          <figcaption class="magazine__caption magazine__caption--overlay">
+            <span class="magazine__num">04</span>
+            <span class="magazine__name">The Weekend</span>
+            <span class="magazine__note">Crisp, undone, sunlit.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="magazine__item reveal" data-reveal="image">
+          <img src="https://images.unsplash.com/photo-1520975888142-7b9cf54c8508?auto=format&fit=crop&w=1200&q=90" alt="Look 05 - Soft Suit" loading="lazy" />
+          <figcaption class="magazine__caption">
+            <span class="magazine__num">05</span>
+            <span class="magazine__name">The Soft Suit</span>
+            <span class="magazine__note">Tailoring meets ease.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="magazine__item reveal" data-reveal="image" data-parallax="14">
+          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1200&q=90" alt="Look 06 - The Drape" loading="lazy" />
+          <figcaption class="magazine__caption magazine__caption--overlay">
+            <span class="magazine__num">06</span>
+            <span class="magazine__name">The Drape</span>
+            <span class="magazine__note">Silk that moves like liquid.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="look-notes" aria-label="Lookbook notes">
+      <div class="look-notes__inner">
+        <div class="look-notes__left">
+          <span class="eyebrow">Editor Notes</span>
+          <h2 class="look-notes__title">The clothes<br /><em>between words</em></h2>
+        </div>
+        <div class="look-notes__right">
+          <p class="look-notes__p">
+            Each look is built to photograph as quietly as it wears. Fabrics are matte,
+            seams are hidden, and highlights arrive only when the light insists.
+          </p>
+          <p class="look-notes__p">
+            Scroll reveals are timed to feel like turning pages: not faster, not slower.
+            Nothing pops. Everything arrives.
+          </p>
+          <a class="text-link" href="collection.html">
+            <span>Explore the collection grid</span>
+            <svg width="20" height="10" viewBox="0 0 20 10" fill="none" aria-hidden="true">
+              <path d="M0 5H18M13 1L18 5L13 9" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--light" role="contentinfo">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__wordmark">MAISON NOIR</span>
+        <p class="footer__tagline">Quiet Luxury. Permanent Presence.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Campaign</h4>
+          <a href="index.html">Home</a>
+          <a href="collection.html">Collection</a>
+          <a href="story.html">Story</a>
+          <a href="credits.html">Credits</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Chapter</h4>
+          <a href="#looks">Looks</a>
+          <a href="collection.html#grid">Product Grid</a>
+          <a href="story.html#chapters">Story Chapters</a>
+          <a href="credits.html#form">Inquiries</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Follow</h4>
+          <a href="credits.html#creditsList">Credits</a>
+          <a href="credits.html">Press</a>
+          <a href="credits.html">Studio</a>
+          <a href="credits.html">Newsletter</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">(c) 2025 MAISON NOIR. All rights reserved.</span>
+      <div class="footer__legal">
+        <a href="credits.html">Privacy</a>
+        <a href="credits.html">Legal</a>
+        <a href="credits.html">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+

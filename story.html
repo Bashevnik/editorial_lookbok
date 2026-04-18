@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON NOIR -- SS25 Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="story">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__wordmark">
+        <div class="loader__line-wrap"><span class="loader__line">MAISON</span></div>
+        <div class="loader__line-wrap"><span class="loader__line loader__line--serif">NOIR</span></div>
+      </div>
+      <div class="loader__rule"></div>
+      <span class="loader__sub">Story / SS25</span>
+    </div>
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+  </div>
+
+  <div class="pagewipe" id="pagewipe" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <div class="cursor__label" id="cursorLabel"></div>
+  </div>
+
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__brand">MAISON NOIR</a>
+    <div class="nav__center">
+      <span class="nav__season">SS25</span>
+    </div>
+    <div class="nav__right">
+      <a href="lookbook.html" class="nav__link">Lookbook</a>
+      <a href="collection.html" class="nav__link">Collection</a>
+      <a href="story.html" class="nav__link nav__link--active">Story</a>
+      <a href="credits.html" class="nav__cta">Credits</a>
+    </div>
+  </nav>
+
+  <header class="page-hero page-hero--story">
+    <div class="page-hero__media">
+      <img src="https://images.unsplash.com/photo-1520975888142-7b9cf54c8508?auto=format&fit=crop&w=1920&q=90" alt="Story hero" loading="eager" />
+      <div class="page-hero__vignette"></div>
+    </div>
+    <div class="page-hero__inner">
+      <span class="eyebrow eyebrow--light">Narrative</span>
+      <h1 class="page-hero__title" data-stagger="lines">Dressed<br /><em>in silence</em></h1>
+      <p class="page-hero__sub">Scroll storytelling with pinned media and chapter-triggered transitions.</p>
+      <div class="page-hero__cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="page-hero__cue-rule"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="story" id="chapters" aria-label="Campaign story chapters">
+      <header class="story__head">
+        <span class="eyebrow">Campaign Story</span>
+        <h2 class="story__title">A sequence of<br /><em>small decisions</em></h2>
+        <p class="story__desc">
+          This page pins the image stage and lets the narrative scroll beside it. Each chapter
+          triggers a new frame, like an editorial spread changing with the page turn.
+        </p>
+      </header>
+
+      <div class="story__rail" id="storyRail">
+        <div class="story__media" aria-hidden="true">
+          <div class="story__stage reveal" data-reveal="image">
+            <img class="story__img is-active" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=90" alt="" />
+            <img class="story__img" src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=1600&q=90" alt="" />
+            <img class="story__img" src="https://images.unsplash.com/photo-1520975869018-9e5a6f3f1b93?auto=format&fit=crop&w=1600&q=90" alt="" />
+            <img class="story__img" src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1600&q=90" alt="" />
+            <img class="story__img" src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1600&q=90" alt="" />
+          </div>
+          <div class="story__stamp">
+            <span class="story__stamp-top">Maison Noir</span>
+            <span class="story__stamp-mid">SS25</span>
+            <span class="story__stamp-bot">Editorial Unit</span>
+          </div>
+        </div>
+
+        <div class="story__chapters">
+          <article class="story__chapter" data-story-index="0">
+            <span class="story__kicker">Chapter 01</span>
+            <h3 class="story__h">Reduction</h3>
+            <p class="story__p">
+              We removed anything that felt like decoration. Buttons only where they earn their place.
+              Seams only where the eye wants a line.
+            </p>
+          </article>
+
+          <article class="story__chapter" data-story-index="1">
+            <span class="story__kicker">Chapter 02</span>
+            <h3 class="story__h">Architecture</h3>
+            <p class="story__p">
+              The silhouette is held by pattern, not stiffness. Linen becomes structure; structure becomes air.
+              The garment stands, then softens as you move.
+            </p>
+          </article>
+
+          <article class="story__chapter" data-story-index="2">
+            <span class="story__kicker">Chapter 03</span>
+            <h3 class="story__h">Light</h3>
+            <p class="story__p">
+              We built for the camera without chasing gloss. Low sheen. Matte finish. Edges that glow only when
+              daylight insists.
+            </p>
+          </article>
+
+          <article class="story__chapter" data-story-index="3">
+            <span class="story__kicker">Chapter 04</span>
+            <h3 class="story__h">Movement</h3>
+            <p class="story__p">
+              A suit that doesn't rush. A dress that doesn't perform. Fabric designed to follow, not lead.
+              The body is the choreography.
+            </p>
+          </article>
+
+          <article class="story__chapter" data-story-index="4">
+            <span class="story__kicker">Chapter 05</span>
+            <h3 class="story__h">Afterimage</h3>
+            <p class="story__p">
+              We end where the story becomes yours: a garment that stays in memory because it never asked for attention.
+              It simply remained.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="locations" id="locations" aria-label="Locations">
+      <div class="locations__inner">
+        <div class="locations__text">
+          <span class="eyebrow">Locations</span>
+          <h2 class="locations__title">Paris / Kyoto<br /><em>in one breath</em></h2>
+          <p class="locations__p">
+            Shot across two cities to hold contrast: stone and paper, shadow and glare, restraint and warmth.
+            Parallax movement is subtle to keep the images feeling like print.
+          </p>
+          <a class="text-link" href="credits.html#creditsList">
+            <span>See full credits</span>
+            <svg width="20" height="10" viewBox="0 0 20 10" fill="none" aria-hidden="true">
+              <path d="M0 5H18M13 1L18 5L13 9" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </a>
+        </div>
+        <div class="locations__media reveal" data-reveal="image" data-parallax="16">
+          <img src="https://images.unsplash.com/photo-1520975979798-51c6e92d0752?auto=format&fit=crop&w=1600&q=90" alt="Location detail" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--light" role="contentinfo">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__wordmark">MAISON NOIR</span>
+        <p class="footer__tagline">Quiet Luxury. Permanent Presence.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Campaign</h4>
+          <a href="index.html">Home</a>
+          <a href="lookbook.html">Lookbook</a>
+          <a href="collection.html">Collection</a>
+          <a href="credits.html">Credits</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Explore</h4>
+          <a href="#chapters">Chapters</a>
+          <a href="#locations">Locations</a>
+          <a href="collection.html#materials">Materials</a>
+          <a href="credits.html#form">Inquiries</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Notes</h4>
+          <a href="credits.html#creditsList">Credits</a>
+          <a href="credits.html">Press</a>
+          <a href="credits.html">Studio</a>
+          <a href="credits.html">Newsletter</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">(c) 2025 MAISON NOIR. All rights reserved.</span>
+      <div class="footer__legal">
+        <a href="credits.html">Privacy</a>
+        <a href="credits.html">Legal</a>
+        <a href="credits.html">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
